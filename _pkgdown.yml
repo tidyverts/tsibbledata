@@ -1,6 +1,13 @@
 url: https://tsibbledata.tidyverts.org
 
 template:
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The tsibbledata hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
   params:
     bootswatch: cosmo
   includes:
